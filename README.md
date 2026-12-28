@@ -1,40 +1,50 @@
-# Olá, eu sou o Elionay Ramalho 👋
+![Elionay Ramalho — Engenharia da Computação, Backend, Dados e Sistemas embarcados](assets/profile-banner.svg)
 
-**Engenharia da Computação | Desenvolvimento Backend | Dados e Sistemas Embarcados**
+## Olá, eu sou o Elionay! 👋
 
-Sou estudante de Engenharia da Computação e tenho interesse em transformar problemas reais em soluções de software. Meu foco está em APIs REST, bancos de dados, automação, testes e integração entre software e hardware.
+Sou estudante de Engenharia da Computação, com interesse em APIs REST, bancos de dados, automação, testes e integração entre software e hardware. Gosto de transformar problemas reais em soluções de software.
 
-Estou em busca de oportunidades de estágio em desenvolvimento de software, dados, QA e tecnologia.
+**Buscando estágio em desenvolvimento de software, dados, QA e tecnologia.**
 
-## Tecnologias
+## 🛠️ Tecnologias e ferramentas
 
-- **Backend e dados:** Python, Node.js, Express, SQL, PostgreSQL, MySQL e SQLite
-- **Frontend:** JavaScript, HTML e CSS
-- **Sistemas embarcados:** C++, ESP32 e Arduino
-- **Ferramentas:** Git, GitHub, Docker, VS Code e testes automatizados
+**Backend & Dados**
 
-## Projetos em destaque
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=FFD43B) ![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=83CD29) ![Express](https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=FFFFFF) ![SQL](https://img.shields.io/badge/SQL-1F2937?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=7CB9E8) ![MySQL](https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=F29111) ![SQLite](https://img.shields.io/badge/SQLite-1F2937?style=flat-square&logo=sqlite&logoColor=62C8EF)
 
-| Projeto | O que demonstra |
-| --- | --- |
-| [ReservaLab API](https://github.com/Elionay1029/reservalab-api) | API REST para reservas de equipamentos, com validação, transações SQLite e testes de concorrência. |
-| [ETL e Automação de Dados](https://github.com/Elionay1029/etl-automacao-dados) | Pipeline Python/pandas que integra CSV, JSON e Excel, valida registros e faz carga idempotente em SQL. |
-| [Fila Clara](https://github.com/Elionay1029/fila-clara) | Painel web de atendimento com regras de fila, persistência local e testes em JavaScript. |
-| [TermoAlerta ESP32](https://github.com/Elionay1029/termoalerta-esp32) | Firmware didático em C++ com histerese, temporização e testes sem placa física; demonstração no Wokwi. |
+**Frontend & Sistemas embarcados**
 
-Esses projetos são demonstrações de portfólio. Os READMEs explicam o problema, as decisões técnicas, como executar cada solução e como verificar seu funcionamento.
+![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-1F2937?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1F2937?style=flat-square&logo=css&logoColor=8AB4F8) ![C++](https://img.shields.io/badge/C%2B%2B-1F2937?style=flat-square&logo=cplusplus&logoColor=7CB9E8) ![ESP32](https://img.shields.io/badge/ESP32-1F2937?style=flat-square&logo=espressif&logoColor=E84D3C) ![Arduino](https://img.shields.io/badge/Arduino-1F2937?style=flat-square&logo=arduino&logoColor=5CE1DC)
 
-## O que estou desenvolvendo
+**Desenvolvimento & Qualidade**
+
+![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=FFFFFF) ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED) ![VS Code](https://img.shields.io/badge/VS%20Code-1F2937?style=flat-square) ![Testes automatizados](https://img.shields.io/badge/Testes%20automatizados-1F2937?style=flat-square)
+
+## 🚀 Projetos em destaque
+
+| Projeto | Stack | O que demonstra |
+| --- | --- | --- |
+| [**ReservaLab API**](https://github.com/Elionay1029/reservalab-api) | Python · SQLite | API REST com validação de reservas e testes de concorrência. |
+| [**ETL e Automação de Dados**](https://github.com/Elionay1029/etl-automacao-dados) | Python · pandas · SQL | Pipeline CSV/JSON/Excel com validação e carga idempotente. |
+| [**Fila Clara**](https://github.com/Elionay1029/fila-clara) | HTML · CSS · JS | Painel de atendimento com regras de fila, persistência local e testes. |
+| [**TermoAlerta ESP32**](https://github.com/Elionay1029/termoalerta-esp32) | C++ · ESP32 | Firmware didático com histerese, temporização, testes e demo no Wokwi. |
+
+São projetos de demonstração de portfólio. Cada README explica o problema, as decisões técnicas e como executar e testar a solução.
+
+## 📚 O que estou desenvolvendo
 
 - APIs com regras de negócio consistentes e tratamento de erros.
 - Automação de dados com validação e rastreabilidade.
 - Testes automatizados e documentação reproduzível.
 - Integração de sensores e sistemas embarcados.
 
-## In English
+<details>
+<summary>🇬🇧 About me in English</summary>
 
 Computer Engineering student interested in backend development, data engineering, software testing and embedded systems. Open to internship opportunities. Explore my public projects above for implementation details and runnable demos.
 
+</details>
+
 ---
 
-[Explore meus repositórios](https://github.com/Elionay1029?tab=repositories)
+<p align="center"><a href="https://github.com/Elionay1029?tab=repositories">Explore todos os meus projetos</a></p>
