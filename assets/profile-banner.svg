@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="190" viewBox="0 0 920 190" role="img" aria-labelledby="title desc">
+  <title id="title">Elionay Ramalho — Engenharia da Computação</title>
+  <desc id="desc">Desenvolvimento backend, dados e sistemas embarcados. Portfólio técnico.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#111827"/><stop offset="1" stop-color="#0b1524"/>
+    </linearGradient>
+    <linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="920" height="190" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="918" height="188" rx="15" fill="none" stroke="#344258" stroke-width="2"/>
+  <path d="M28 38h130" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="28" y="65" fill="#a5b4fc" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">PORTFÓLIO TÉCNICO</text>
+  <text x="28" y="110" fill="#f8fafc" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="43" font-weight="750">Elionay Ramalho</text>
+  <text x="30" y="143" fill="#d7e2f2" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="20">Engenharia da Computação</text>
+  <text x="30" y="169" fill="#a5b4fc" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="15">Backend • Dados • Sistemas embarcados</text>
+  <g transform="translate(747 48)" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 24 0 47l22 23 M104 24l22 23-22 23 M78 4 48 90"/>
+  </g>
+  <circle cx="856" cy="30" r="3" fill="#22d3ee"/><circle cx="873" cy="30" r="3" fill="#a78bfa"/><circle cx="890" cy="30" r="3" fill="#64748b"/>
+</svg>
