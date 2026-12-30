@@ -6,6 +6,8 @@ Sou estudante de Engenharia da Computação, com interesse em APIs REST, bancos 
 
 **Buscando estágio em desenvolvimento de software, dados, QA e tecnologia.**
 
+🌐 **[Acesse meu portfólio profissional](https://elionay-ramalho-portfolio.syrupy-spool-2084.chatgpt.site)** — projetos, experiência, demonstrações e currículo.
+
 ## 🛠️ Tecnologias e ferramentas
 
 **Backend & Dados**
