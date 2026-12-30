@@ -2,11 +2,23 @@
 
 ## Olá, eu sou o Elionay! 👋
 
-Sou estudante de Engenharia da Computação, com interesse em APIs REST, bancos de dados, automação, testes e integração entre software e hardware. Gosto de transformar problemas reais em soluções de software.
+Sou estudante de Engenharia da Computação, com interesse em APIs REST, bancos de dados, automação, testes, segurança defensiva e integração entre software e hardware. Gosto de transformar problemas reais em soluções de software.
 
-**Buscando estágio em desenvolvimento de software, dados, QA e tecnologia.**
+**Buscando estágio em desenvolvimento de software, dados, QA, cibersegurança defensiva e sistemas embarcados.**
 
 🌐 **[Acesse meu portfólio profissional](https://elionay-ramalho-portfolio.syrupy-spool-2084.chatgpt.site)** — projetos, experiência, demonstrações e currículo.
+
+## 🚀 Projetos em destaque · vitrine profissional
+
+| Projeto | Stack | O que demonstra |
+| --- | --- | --- |
+| [**ReservaLab API**](https://github.com/Elionay1029/reservalab-api) | Python · SQLite | API REST com validação de reservas e testes de concorrência. |
+| [**ETL e Automação de Dados**](https://github.com/Elionay1029/etl-automacao-dados) | Python · pandas · SQL | Pipeline CSV/JSON/Excel com validação e carga idempotente. |
+| [**Fila Clara**](https://github.com/Elionay1029/fila-clara) | HTML · CSS · JS | Painel de atendimento com regras de fila, persistência local e testes. |
+| [**TermoAlerta ESP32**](https://github.com/Elionay1029/termoalerta-esp32) | C++ · ESP32 | Firmware didático com histerese, temporização, testes e demo no Wokwi. |
+| [**Monitoramento e Auditoria de Rede**](https://github.com/Elionay1029/monitoramento-auditoria-rede) | Python · Scapy | Auditoria defensiva com inventário, comparação com baseline, análise offline de PCAP e relatórios de mitigação. Demonstração com dados de exemplo. |
+
+São projetos de demonstração de portfólio. Cada README explica o problema, as decisões técnicas e como executar e testar a solução.
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -22,16 +34,9 @@ Sou estudante de Engenharia da Computação, com interesse em APIs REST, bancos 
 
 ![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=FFFFFF) ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED) ![VS Code](https://img.shields.io/badge/VS%20Code-1F2937?style=flat-square) ![Testes automatizados](https://img.shields.io/badge/Testes%20automatizados-1F2937?style=flat-square)
 
-## 🚀 Projetos em destaque
+**Segurança defensiva**
 
-| Projeto | Stack | O que demonstra |
-| --- | --- | --- |
-| [**ReservaLab API**](https://github.com/Elionay1029/reservalab-api) | Python · SQLite | API REST com validação de reservas e testes de concorrência. |
-| [**ETL e Automação de Dados**](https://github.com/Elionay1029/etl-automacao-dados) | Python · pandas · SQL | Pipeline CSV/JSON/Excel com validação e carga idempotente. |
-| [**Fila Clara**](https://github.com/Elionay1029/fila-clara) | HTML · CSS · JS | Painel de atendimento com regras de fila, persistência local e testes. |
-| [**TermoAlerta ESP32**](https://github.com/Elionay1029/termoalerta-esp32) | C++ · ESP32 | Firmware didático com histerese, temporização, testes e demo no Wokwi. |
-
-São projetos de demonstração de portfólio. Cada README explica o problema, as decisões técnicas e como executar e testar a solução.
+![Scapy](https://img.shields.io/badge/Scapy-1F2937?style=flat-square) · Análise offline de tráfego, inventário de rede, evidências e mitigação em ambientes de estudo.
 
 ## 📚 O que estou desenvolvendo
 
@@ -39,11 +44,25 @@ São projetos de demonstração de portfólio. Cada README explica o problema, a
 - Automação de dados com validação e rastreabilidade.
 - Testes automatizados e documentação reproduzível.
 - Integração de sensores e sistemas embarcados.
+- Monitoramento defensivo e análise de evidências com dados de demonstração.
+
+<details>
+<summary>📁 Projetos anteriores e experimentos</summary>
+
+Repositórios mantidos separadamente da vitrine. A seleção acima prioriza projetos com documentação e demonstrações reproduzíveis.
+
+- [CRUD-Planejamento](https://github.com/Elionay1029/CRUD-Planejamento) — repositório anterior, ainda sem conteúdo publicado.
+- [loja](https://github.com/Elionay1029/loja) — repositório anterior, ainda sem conteúdo publicado.
+- [layout-master](https://github.com/Elionay1029/layout-master) — repositório anterior, sem README identificado.
+
+</details>
 
 <details>
 <summary>🇬🇧 About me in English</summary>
 
-Computer Engineering student interested in backend development, data engineering, software testing and embedded systems. Open to internship opportunities. Explore my public projects above for implementation details and runnable demos.
+Computer Engineering student interested in backend development, data engineering, software testing, defensive cybersecurity and embedded systems. Open to internship opportunities.
+
+My featured portfolio includes a REST reservation API, a data ETL pipeline, a service queue dashboard, an ESP32 firmware demo and a defensive network-auditing project using sample data. Explore the projects above for implementation details and runnable demos, or visit my [professional portfolio](https://elionay-ramalho-portfolio.syrupy-spool-2084.chatgpt.site).
 
 </details>
 
